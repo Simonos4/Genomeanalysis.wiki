@@ -1,6 +1,10 @@
 ## Project overview
+**Outline:**  
 The project will stretch over roughly 8 weeks from the 23/3 - 17/5 
 (((write general outline and main steps)))
+
+**Project goal:**  
+bla bla
 
 ### "Wondershare" or any other project plan
 
