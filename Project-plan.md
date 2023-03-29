@@ -1,7 +1,8 @@
 ## Project overview
 **Outline:**  
-The project will stretch over roughly 8 weeks from the 23/3 to the 17/5. The project is based around sequenced data from Leptospirillum ferriphilum and the results from the article "_Multi-omics Reveals the Lifestyle of the Acidophilic, Mineral-
-Oxidizing Model Species Leptospirillum ferriphilum_". The project is divided into 4 major parts:  trimming, Assembly of DNA, Annotation and Analysis.   When the analysis has been conducted a project presentation will be held to present the results. 
+The project will stretch over roughly 8 weeks from the 23/3 to the 17/5. It is based around sequenced data from the bacteria Leptospirillum ferriphilum and the results from the article "_Multi-omics Reveals the Lifestyle of the Acidophilic, Mineral-
+Oxidizing Model Species Leptospirillum ferriphilum_" which has laid the foundation to the project. The project itself will be divided into 4 main parts:  Trimming of the raw DNA, Assembly of the trimmed DNA, Annotation using RNA and Analysis of the annotated data. All of the parts will be done using the UPPMAX super computer.  
+When the analysis has been conducted a project presentation will be held to present the results. 
 
 **Project goal**  
 The goal of the project is to:  
