@@ -8,10 +8,10 @@ bla bla
 
 ### "Wondershare" or any other project plan
 
-### Timeline with dates
+### Timeline
 
-### Economy in hours
+### Economy
 
 ### GAP
-
+![](https://github.com/Simonos4/Genomeanalysis/blob/42964bb0e7bd050757e9c2ae681151f4a8509076/Timeline%20project%20genome%20analysis.png)
 ### Organization of working directory
