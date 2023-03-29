@@ -1,9 +1,12 @@
 ## Project overview
 **Outline:**  
-The project will stretch over roughly 8 weeks from the 23/3 to the 17/5. The project is generally divided into trimming, Assembly of DNA, Annotation and Analysis. After this a project presentation will be held. 
+The project will stretch over roughly 8 weeks from the 23/3 to the 17/5. The project is based around sequenced data from Leptospirillum ferriphilum and the results from the article "_Multi-omics Reveals the Lifestyle of the Acidophilic, Mineral-
+Oxidizing Model Species Leptospirillum ferriphilum_". The project is divided into 4 major parts:  trimming, Assembly of DNA, Annotation and Analysis.   When the analysis has been conducted a project presentation will be held to present the results. 
 
 **Project goal**  
-The goal of the project is to assemble, annotate and analyse the given data set, comparing functionalities to the article. 
+The goal of the project is to:  
+* Assemble, annotate and analyse the given data set, comparing functionalities of the model species Leptospirillum ferriphilum to the article.
+* Learn how to assemble and annotate a genome.
 
 ### Time management and economy
 The projects budget is purely based on time available. The project has 14 dedicated lab sessions, each with 4 hours of work time, totalling 56 hours. Excluded to these 56 working hours I will try to work an additional 4 hours per week. The labs + the outside work will give me an average of 11 hours of work per week and a total of 88 hours for the whole project. In addition to the lab session being a good opportunity for work, they are also allocated time slots, booked for us to use UPPMAX. Most of the important work and program/script running will be done during the lab hours, and the 4 extra hours per week will be used for preparations. 
