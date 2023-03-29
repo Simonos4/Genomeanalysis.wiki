@@ -23,5 +23,8 @@ Table 1: _Work progress divided in time of weeks. Green squares is the marked un
 
 ![](https://github.com/Simonos4/Genomeanalysis/blob/42964bb0e7bd050757e9c2ae681151f4a8509076/GANT%20-%20Genomeanalysis.png)
 
-
- 
+### Data management
+Each lab session I will keep a short log of everything I have done, potential troubles I encoutered or anything worth noting. After each session I will also push all my work to GitHub to make sure that my repository will be up to date.  
+Other than that I will save all versions of code, and organise it in order by when it was done. 
+> Genome analysis
+>> Potato 
