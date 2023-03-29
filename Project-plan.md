@@ -28,13 +28,13 @@ Each lab session I will keep a short log of everything I have done, potential tr
 Other than that I will save all versions of code, and organise it in order by when it was done. 
 Rough outline of my repository:  
 
-> Genome analysis
->> Raw Data
->>> DNA
->>> RNA
->>> Reference 
->> Trimmed Data
->> Aligned Data
->> Annotated Data
->> Analysis
->> Scrap
+Genome analysis  
+&nbsp;&nbsp;&nbsp;&nbsp; Raw Data  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; DNA  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; RNA  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Reference    
+&nbsp;&nbsp;&nbsp;&nbsp; Trimmed Data  
+&nbsp;&nbsp;&nbsp;&nbsp; Assembled Data  
+&nbsp;&nbsp;&nbsp;&nbsp; Annotated Data  
+&nbsp;&nbsp;&nbsp;&nbsp; Analysis  
+&nbsp;&nbsp;&nbsp;&nbsp; Scrap  
