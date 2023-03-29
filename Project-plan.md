@@ -2,18 +2,22 @@
 **Outline:**  
 The project will stretch over roughly 8 weeks from the 23/3 to the 17/5. The project is generally divided into trimming, Assembly of DNA, Annotation and Analysis. After this a project presentation will be held. 
 
-**Project goal:**  
+**Project goal**  
 The goal of the project is to assemble, annotate and analyse the given data set, comparing functionalities to the article. 
 
 ### Time management and economy
 The projects budget is purely based on time available. The project has 14 dedicated lab sessions, each with 4 hours of work time, totalling 56 hours. Excluded to these 56 working hours I will try to work an additional 4 hours per week. The labs + the outside work will give me an average of 11 hours of work per week and a total of 88 hours for the whole project. In addition to the lab session being a good opportunity for work, they are also allocated time slots, booked for us to use UPPMAX. Most of the important work and program/script running will be done during the lab hours, and the 4 extra hours per week will be used for preparations. 
 
 ### Network Timeline
-Figure 1: _A visualization of the timeline with specified programs for each step of the project. This will be the basis for how the data management will be arranged._
+
 ![](https://github.com/Simonos4/Genomeanalysis/blob/42964bb0e7bd050757e9c2ae681151f4a8509076/Timeline%20project%20genome%20analysis.png)
 
-### GANTT-schema and week by week schedule
+Figure 1: _A visualization of the timeline with specified programs for each step of the project. This will be the basis for how the data management will be arranged._
+
+### GANTT-schema as a week by week schedule
+Table 1: _Work progress divided in time of weeks. Green squares is the marked under each week I will work with a specific task of the project. The red squares are deadlines of specific tasks, marked with exact dates._
+
 ![](https://github.com/Simonos4/Genomeanalysis/blob/42964bb0e7bd050757e9c2ae681151f4a8509076/GANT%20-%20Genomeanalysis.png)
 
-Work progress divided in time of weeks. Green squares is the marked under each week I will work with a specific task of the project. The red squares are deadlines of specific tasks, marked with exact dates.
+
  
