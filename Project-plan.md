@@ -26,5 +26,15 @@ Table 1: _Work progress divided in time of weeks. Green squares is the marked un
 ### Data management
 Each lab session I will keep a short log of everything I have done, potential troubles I encoutered or anything worth noting. After each session I will also push all my work to GitHub to make sure that my repository will be up to date.  
 Other than that I will save all versions of code, and organise it in order by when it was done. 
+Rough outline of my repository:  
+
 > Genome analysis
->> Potato 
+>> Raw Data
+>>> DNA
+>>> RNA
+>>> Reference 
+>> Trimmed Data
+>> Aligned Data
+>> Annotated Data
+>> Analysis
+>> Scrap
