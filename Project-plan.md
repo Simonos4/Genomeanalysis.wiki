@@ -11,7 +11,7 @@ bla bla
 ### Timeline with dates
 
 ### Economy in hours
-![test](https://drive.google.com/drive/folders/1-JbcrlR1xzbvEOYkeiuLZnAmAFWtFsL6)
+![test](https://drive.google.com/drive/folders/1-JbcrlR1xzbvEOYkeiuLZnAmAFWtFsL6.png)
 ### GAP
 
 ### Organization of working directory
