@@ -1,7 +1,9 @@
 ## Project overview
+Revised: 2023/03/31  
+
 **Outline:**  
 The project will stretch over roughly 8 weeks from the 23/3 to the 17/5. It is based around sequenced data from the bacteria Leptospirillum ferriphilum and the results from the article "_Multi-omics Reveals the Lifestyle of the Acidophilic, Mineral-
-Oxidizing Model Species Leptospirillum ferriphilum_" which has laid the foundation to the project. The project itself will be divided into 4 main parts:  Trimming of the raw DNA, Assembly of the trimmed DNA, Annotation using RNA and Analysis of the annotated data. All of the parts will be done using the UPPMAX super computer.  
+Oxidizing Model Species Leptospirillum ferriphilum_" which has laid the foundation to the project. The project itself will be divided into 4 main parts:  Trimming of RNA, Assembly of DNA, Annotation using RNA and Analysis of the annotated data. All of the parts will be done using the UPPMAX super computer.  
 When the analysis has been conducted a project presentation will be held to present the results. 
 
 **Project goal**  
@@ -14,18 +16,18 @@ The projects budget is purely based on time available. The project has 14 dedica
 
 ### Network Timeline
 
-![](https://github.com/Simonos4/Genomeanalysis/blob/42964bb0e7bd050757e9c2ae681151f4a8509076/Timeline%20project%20genome%20analysis.png)
+![](https://github.com/Simonos4/Genomeanalysis/blob/3138c763964fecfaa075a5d860306c0522e60c93/Timeline_v2.png)
 
 Figure 1: _A visualization of the timeline with specified programs for each step of the project. This will be the basis for how the data management will be arranged._
 
 ### GANTT-schema as a week by week schedule
-Table 1: _Work progress divided in time of weeks. Green squares is the marked under each week I will work with a specific task of the project. The red squares are deadlines of specific tasks, marked with exact dates._
+Table 1: _Work progress divided in time of weeks. Green squares under each week represent which task of the project I intend to work with during that week. The red squares are deadlines of specific tasks, marked with exact dates._
 
-![](https://github.com/Simonos4/Genomeanalysis/blob/42964bb0e7bd050757e9c2ae681151f4a8509076/GANT%20-%20Genomeanalysis.png)
+![](https://github.com/Simonos4/Genomeanalysis/blob/3138c763964fecfaa075a5d860306c0522e60c93/GANT.png)
 
 ### Data management
-Each lab session I will keep a short log of everything I have done, potential troubles I encoutered or anything worth noting. After each session I will also push all my work to GitHub to make sure that my repository will be up to date.  
-Other than that I will save all versions of code, and organise it in order by when it was done. 
+Each lab session I will keep a short log of everything I have done, potential troubles I encoutered or anything worth noting. After each session I will also push all code to GitHub to make sure that my repository will be up to date.  
+Other than that I will organise my repository in order by when it was done. 
 Rough outline of my repository:  
 
 Genome analysis  
@@ -33,8 +35,8 @@ Genome analysis
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; DNA  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; RNA  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Reference    
-&nbsp;&nbsp;&nbsp;&nbsp; Trimmed Data  
-&nbsp;&nbsp;&nbsp;&nbsp; Assembled Data  
-&nbsp;&nbsp;&nbsp;&nbsp; Annotated Data  
+&nbsp;&nbsp;&nbsp;&nbsp; Trimmed RNA   
+&nbsp;&nbsp;&nbsp;&nbsp; Assembled DNA   
+&nbsp;&nbsp;&nbsp;&nbsp; Annotated Data   
 &nbsp;&nbsp;&nbsp;&nbsp; Analysis  
 &nbsp;&nbsp;&nbsp;&nbsp; Scrap  
