@@ -1,1 +1,13 @@
-Here I will go through all of the steps of the genome assemby process. 
+# Assembly - _Canu_
+
+
+
+# Annotation - _Prokka_
+
+
+
+# Assembly evaluation - _QUAST_
+
+
+
+# Synteny comparison - _blastn_
