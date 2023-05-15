@@ -18,6 +18,5 @@ The project in split in to two major blocks; **Assembly** and **Differential exp
 * Reads counting _HTSeq_
 * Main differential expression analysis _DESeq2_
 
-
   
-On this wiki you will find detailed explanations and descriptions of all of the above and a project plan of the workflow.
+On this wiki you will find detailed explanations and descriptions of all of the above and a project plan of the project workflow.
