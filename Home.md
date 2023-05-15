@@ -21,3 +21,4 @@ The project in split in to two major blocks; **Assembly** and **Differential exp
 
   
 On this wiki you will find detailed explanations and descriptions of all of the above and a project plan of the project workflow.
+![image](https://github.com/Simonos4/Genomeanalysis/assets/92506109/b9971d16-d448-48da-98d9-cc3e893248e4)
