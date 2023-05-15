@@ -4,13 +4,13 @@ This project looks at the iron oxiding bacteria _Leptospirillum ferriphilum_. Th
 
 ## Outline of project
 The project in split in to two major blocks; **Assembly** and **Differential expression**, and will contiue for roughly 10 weeks.  
-**Assembly** will be based on sequencing material from the article "_Multi-omics reveal the lifestyle of the acidophilic, mineral-oxidizing model species Leptospirillum ferriphilumT_" with the aim to _de novo_ assembly the genome. These methods, softwares and techniques will be used:  
+**Assembly** will be based on sequencing material from the article "_Multi-omics reveal the lifestyle of the acidophilic, mineral-oxidizing model species Leptospirillum ferriphilumT_" with the aim to _de novo_ assembly the genome using the following methods, softwares and techniques:  
 * Genome assembly _Canu_
 * Genome annotation _Prokka_
 * Assembly evaluation _QUAST_
 * Synteny comparison _blastn_  
   
-**Differential expression** will be based on the transcriptome data from Leptospirillum ferriphilum from cultures grown in chemostat and batch leaching culture conditions. These methods, softwares and techniques will be used:  
+**Differential expression** will be based on the transcriptome data from Leptospirillum ferriphilum from cultures grown in chemostat and batch leaching culture conditions. Using the following methods, softwares and techniques:  
 * Quality control of RNA-reads _FastQC_
 * Trimming of RNA _Trimmomatic_
 * Mapping _BWA_
