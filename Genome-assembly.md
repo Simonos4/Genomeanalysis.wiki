@@ -1,6 +1,6 @@
 # Assembly - *Canu*
 
-The sequences used were produced from PacBio sequencing, a long-read sequencer. To assemble the genome, the software Canu was used as it is a *de novo* whole-genome assembler used to assemble long-reads.
+The sequences used were produced from PacBio sequencing, a long-read sequencer. To assemble the genome, the software Canu was thus chosen as it is a *de novo* whole-genome assembler used to assemble long-reads.
 
 To run Canu, the following code was used:
 
