@@ -9,6 +9,9 @@ The project in split in to two major blocks; **Assembly** and **Differential exp
 * Genome annotation _Prokka_
 * Assembly evaluation _QUAST_
 * Synteny comparison _blastn_  
+
+  
+On this wiki you will find detailed explanations and descriptions of all of the above and a project plan of the workflow. 
   
 **Differential expression** will be based on the transcriptome data from Leptospirillum ferriphilum from cultures grown in chemostat and batch leaching culture conditions. Using the following methods, softwares and techniques:  
 * Quality control of RNA-reads _FastQC_
