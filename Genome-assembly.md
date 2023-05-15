@@ -11,7 +11,7 @@ canu \
  maxThreads=4 \
  -pacbio $INPUT/*
 ~~~
-^^-p^^ is a index
+^^ -p ^^ is a index
 # Assembly evaluation - _QUAST_
 
 
