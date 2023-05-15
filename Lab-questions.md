@@ -1,5 +1,5 @@
 ### Reads quality control - _FASTQ_
-- What is the structure of a FASTQ file?  
+- _What is the structure of a FASTQ file?_  
 TEsting
 - How is the quality of the data stored in the FASTQ files? How are paired reads identified?
 - How is the quality of your data?
