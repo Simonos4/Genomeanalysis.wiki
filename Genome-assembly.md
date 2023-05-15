@@ -1,7 +1,10 @@
-# Assembly - _Canu_
-The sequences used were produced from PacBio sequencing, a long-read sequencer. To assble the genome the software Canu was used as it is a _de novo_ whole-genome assembler used to assemble long-reads.  
-  
-Code:
+# Assembly - *Canu*
+
+The sequences used were produced from PacBio sequencing, a long-read sequencer. To assemble the genome, the software Canu was used as it is a *de novo* whole-genome assembler used to assemble long-reads.
+
+To run Canu, the following code was used:
+
+ 
 ~~~
 canu \
  -p lferriphilum \
@@ -11,7 +14,16 @@ canu \
  maxThreads=4 \
  -pacbio $INPUT/*
 ~~~
-With the basic parametes `-p` as an index for the output files `-d`. `genomeSize` is set as an approximate genome size of the fasta file that is input. `useGrid=false` restrict canu to run only on the current machine, simplyfying the process and making it less computationally heavy, `maxThreds` just sets the max threads allowed to use by the machine. On the last line `pacbio` is specified to tell canu that the input files are created by PacBio.  
+
+With the basic parameters:
+- `-p` as an index for the output files `-d`.
+- `genomeSize` is set as an approximate genome size of the input FASTA file.
+- `useGrid=false` restricts Canu to run only on the current machine, simplifying the process and making it less computationally heavy.
+- `maxThreads` sets the maximum threads allowed to be used by the machine.
+- On the last line, `pacbio` is specified to inform Canu that the input files are created by PacBio.
+
+
+
 # Assembly evaluation - _QUAST_
 
 
